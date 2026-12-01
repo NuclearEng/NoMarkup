@@ -3,7 +3,7 @@
 #
 # Build:
 #   docker build -f deploy/docker/migrate.Dockerfile -t ghcr.io/nomarkup/migrate:TAG .
-FROM migrate/migrate:v4.18.1
+FROM migrate/migrate:v4.20.1
 
 COPY database/migrations /migrations
 
